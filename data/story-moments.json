@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "title": "O Início Invisível",
+    "text": "Paixão, teve um dia aqui em casa, entre amigos, risadas e silêncio confortável…\nquando dormimos abraçados.\nNaquele momento, sem data e sem aviso, eu comecei a te enxergar diferente.",
+    "date": null,
+    "imageUrl": null
+  },
+  {
+    "id": 2,
+    "title": "A Promessa Cumprida",
+    "text": "Um dia antes, eu te disse no Instagram que te beijaria.\nVocê não acreditou.\nNo dia seguinte, na escola, eu cumpri.\nE ali, tudo mudou.",
+    "date": null,
+    "imageUrl": null
+  },
+  {
+    "id": 3,
+    "title": "A Conexão",
+    "text": "Numa quinta-feira, na nossa primeira vez,\no que já era intenso ficou ainda mais forte.\nNão foi só proximidade… foi conexão.",
+    "date": null,
+    "imageUrl": null
+  },
+  {
+    "id": 4,
+    "title": "O Colo",
+    "text": "Quando já estávamos próximos, você veio aqui em casa.\nConversamos…\ne você desabou de chorar no meu colo pela primeira vez.\nAli, Paixão, foi o auge da nossa conexão pra mim.",
+    "date": null,
+    "imageUrl": null
+  },
+  {
+    "id": 5,
+    "title": "A Maior Dor",
+    "text": "Nosso maior desafio.\nA maior dor.\nO momento em que não pudemos ficar juntos…\nmas escolhemos continuar.",
+    "date": "18 de novembro",
+    "imageUrl": null
+  },
+  {
+    "id": 6,
+    "title": "O Lugar Certo",
+    "text": "Sua mãe me chamou pra ir na sua casa.\nFizemos pastéis juntos.\nEu discuti futebol com o Alan e fofoquei com sua mãe.\nAli eu percebi:\nmesmo sem estar 'liberado', eu já tinha tudo que queria.",
+    "date": "26 de dezembro",
+    "imageUrl": null
+  },
+  {
+    "id": 7,
+    "title": "Depois de Tudo",
+    "text": "Depois de tudo que enfrentamos juntos,\nvocê me chamou pra te levar pra tirar o título de eleitor.\nMeses sem poder nem se tocar direito…\ne ali, a gente se beijou de novo.",
+    "date": "5 de janeiro",
+    "imageUrl": null
+  }
+]
